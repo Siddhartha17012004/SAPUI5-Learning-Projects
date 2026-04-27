@@ -1,0 +1,34 @@
+{
+  "Employees": [
+    {
+      "EmpId": "E001",
+      "Name": "Suvendu",
+      "Age": 25,
+      "City": "Bhubaneswar"
+    },
+    {
+      "EmpId": "E002",
+      "Name": "Rohit",
+      "Age": 17,
+      "City": "Mumbai"
+    },
+    {
+      "EmpId": "E003",
+      "Name": "Anita",
+      "Age": 30,
+      "City": "Delhi"
+    },
+    {
+      "EmpId": "E004",
+      "Name": "Karan",
+      "Age": 15,
+      "City": "Hyderabad"
+    },
+    {
+      "EmpId": "E005",
+      "Name": "Priya",
+      "Age": 22,
+      "City": "Chennai"
+    }
+  ]
+}

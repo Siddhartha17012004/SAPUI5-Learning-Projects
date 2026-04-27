@@ -1,0 +1,303 @@
+<mvc:View controllerName="bindingproject.controller.View1"
+    
+    xmlns:m="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+	xmlns:core="sap.ui.core"
+	xmlns:mdc="sap.ui.mdc"
+	xmlns="sap.ui.table"
+	>
+    
+    <m:Page id="page" title="{i18n>title}">
+
+
+        <!-- <Toolbar>
+ 
+             <Title text="Employee List"></Title>
+        <ToolbarSpacer/>
+                <ComboBox  placeholder="Select Employee"
+                           items="{EmpModel>/Employees}">
+                   <items>
+                      <core:Item
+                          key="{EmpModel>EmpId}"
+                          text="{EmpModel>Name}" />
+                   </items>
+                </ComboBox>
+
+        </Toolbar> -->
+
+    <!-- <Table items="{EmpModel>/Employees}" >
+       <columns>
+                    <Column>
+                       <Text text="EmpId"/>
+                    </Column>
+                    <Column>
+                       <Text text="Name"/>
+                    </Column>
+                    <Column>
+                       <Text text="Department"/>
+                    </Column>
+                    <Column>
+                       <Text text="Salary"/>
+                    </Column>
+                    <Column>
+                       <Text text="Location"/>
+                    </Column>
+       </columns>
+
+
+                   <ColumnListItem>
+                        <cells>
+                           <Text text="{EmpModel>EmpId}"/>
+                           <Text text="{EmpModel>Name}"/>
+                           <Text text="{EmpModel>Department}"/>
+                           <Text text="{EmpModel>Salary}"/>
+                           <Text text="{EmpModel>Location}"/>
+                          
+                        </cells>
+                    </ColumnListItem>
+    
+    </Table> -->
+
+    <!-- <List items="{EmpModel>/Employees}">
+        <items>
+          <StandardListItem 
+               title="{EmpModel>Name}"
+               description="{EmpModel>Department}"
+                info="{EmpModel>Location}"
+          />
+        </items>
+    </List> -->
+
+    <!-- <List items="{EmpModel>/Employees}">
+        <items>
+          <CustomListItem> 
+               
+               <Text text="{EmpModel>Salary}"></Text>
+               
+          </CustomListItem> 
+        </items>
+    </List> -->
+
+                <!-- form -->
+	<!-- <VBox class="sapUiSmallMargin">
+		<f:SimpleForm binding="{viewModel>/}">
+			<f:content>
+				<Label text="EmpId" />
+				<Input id="name" value="{viewModel>EmpId}" />
+				<Label text="Name" />
+				<Input value="{viewModel>Name}"/>
+				<Label text="Department" />
+				<Input value="{viewModel>Department}"/>
+				<Label text="Salary" />
+				<Input value="{viewModel>Salary}"/>
+				<Label text="Location" />
+				<Input value="{viewModel>Location}"/>
+				
+			
+			</f:content>
+		</f:SimpleForm>
+	</VBox> -->
+   
+                                              <!-- table -->
+   <!-- <Table id="idProductsTable"
+		    items="{EmpModel>/Employees}"
+            mode="MultiSelect"
+            itemPress="onRowClick">
+		<columns>
+			<Column
+				width="12em">
+				<Text text="EmpId" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Name" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Department" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Salary" />
+			</Column>
+			<Column
+				minScreenWidth="Tablet"
+				demandPopin="true">
+				<Text text="City" />
+			</Column>
+		</columns>
+		<items>
+			<ColumnListItem vAlign="Middle" type="Active">
+				<cells>
+					<Text
+						text="{EmpModel>EmpId}" />
+					<Text
+						text="{EmpModel>Name}" />
+					<Text
+						text="{EmpModel>Department}" />
+					<Text
+						text="{EmpModel>Salary}" />
+					<Text
+						text="{EmpModel>Location}" />
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table> -->
+                         
+                         <!-- qn 2 -->
+
+<!-- <VBox class="sapUiSmallMargin" >
+		<f:SimpleForm binding="{EmpModel>/newStudent}" >
+			<f:content>
+				<Label text="StudentID" />
+				<Input value="{EmpModel>StudentID}" />
+				<Label text="StudentNAME" />
+				<Input value="{EmpModel>StudentNAME}"/>
+				<Label text="StudentAge" />
+				<Input value="{EmpModel>StudentAge}"/>
+				<Label text="StudentCourse" />
+				<Input value="{EmpModel>StudentCourse}"/>
+				<Label text="StudentCity" />
+				<Input value="{EmpModel>StudentCity}"/>
+				 <Button text="Save" press="onSave" type="Emphasized"/>
+			   
+			</f:content>
+        
+		</f:SimpleForm>
+	</VBox> -->
+
+<!-- 
+    <Table id="idProductsTable"
+		    items="{EmpModel2>/student}"
+            >
+		<columns>
+			<Column
+				width="12em">
+				<Text text="Student ID" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Student Name" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Student Age" />
+			</Column>
+			<Column
+				width="12em">
+				<Text text="Student Course" />
+			</Column>
+			<Column>
+				<Text text="Student City" />
+			</Column>
+		</columns>
+		<items>
+			<ColumnListItem vAlign="Middle" type="Active">
+				<cells>
+					<Text
+						text="{i18n>StudenDetails}" />
+					<Text
+						text="{EmpModel2>StudentNAME}" />
+					<Text
+						text="{EmpModel2>StudentAge}" />
+					<Text
+						text="{EmpModel2>StudentCourse}" />
+					<Text
+						text="{EmpModel2>StudentCity}" />
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table> -->
+
+	<!-- <Button press=".onOpenDialog" text="open me"/> -->
+
+<!-- 
+	<Button press="onRowClick2" text="Click Me" class="sidhu"/> -->
+
+
+	
+
+
+
+
+
+
+	<!-- <List itemPress="onRowClick"
+	id="EmpIdTable"
+	items="{EmpModel3>/Employees}">
+        <items>
+          <CustomListItem  type="Active"> 
+               
+               <Text text="{EmpModel3>EmpId}"></Text>
+               <Text text="{EmpModel3>Name}"></Text>
+               <Text text="{EmpModel3>Age}"></Text>
+               <Text text="{EmpModel3>City}"></Text>
+               <Text text="{
+                    path: 'EmpModel3>Age',
+                    formatter: '.formatter.checkVoteEligibility'
+                }"
+				/>
+               
+          </CustomListItem> 
+        </items>
+    </List> -->
+ 
+ 
+
+
+		<Table
+				rows="{EmpModel2>/student}"
+				selectionMode="MultiToggle"
+					paste="onPaste"
+				 rowSelectionChange="onRowClick"
+				ariaLabelledBy="title">
+			
+				<columns>
+					<Column width="11rem">
+						<m:Label text="Student Id" />
+						<template>
+							<m:Text text="{EmpModel2>StudentID}" wrapping="false" />
+						</template>
+					</Column>
+					<Column width="11rem">
+						<m:Label text="Student Name" />
+						<template>
+							<m:Text text="{EmpModel2>StudentNAME}" wrapping="false" />
+						</template>
+						
+					</Column>
+					<Column width="11rem">
+						<m:Label text="StudentAge" />
+						<template>
+							<m:Text text="{EmpModel2>StudentAge}" wrapping="false" />
+						</template>
+						
+					</Column>
+					<Column width="11rem">
+						<m:Label text="Student Course" />
+						<template>
+							<m:Text text="{EmpModel2>StudentCourse}" wrapping="false" />
+						</template>
+						
+					</Column>
+					<Column width="11rem">
+						<m:Label text="Student City" />
+						<template>
+							<m:Text text="{EmpModel2>StudentCity}" wrapping="false" />
+						</template>
+						
+					</Column>
+					
+				
+					
+				</columns>
+			</Table>
+
+			<m:Button press="onRowClick2" text="Click Me" class="sidhu"/>
+
+	
+
+
+    </m:Page>
+</mvc:View>

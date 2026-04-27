@@ -1,0 +1,141 @@
+<mvc:View xmlns:cards="sap.f.cards"
+controllerName="ui5.walkthrough.controller.App"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc">
+   <!-- <Text text="Hello World"/> -->
+ <Button
+      text="{Odata>/recipient/name}"
+      press=".onShowHello"/>
+  <!-- <Input
+      value="{/recipient/name}"
+      
+      valueLiveUpdate="true"
+      width="60%"/> -->
+
+   
+   DatePicker
+<VBox>
+    <Label text="simple DatePicker" labelFor="DP1"/>
+				<DatePicker
+					id="DP1"
+					placeholder="Enter Date"
+					change="handleChange"
+                displayFormat="dd/MM/yyyy"
+                        valueFormat="yyyy-MM-dd"
+                        width="200px"
+               
+               
+            
+					class="sapUiSmallMarginBottom"/>
+               </VBox>
+  <!-- link -->
+<VBox>
+   <Link
+      text="Click here"
+      href="https://www.google.com"
+      target="_blank" />
+</VBox>
+<VBox class="sapUiSmallMargin">
+    <Label text="Default Search Field:" />
+    <SearchField
+        width="200px"
+        class="sapUiSmallMargin" />
+</VBox>
+
+
+      <VBox
+        class="sapUiSmallMargin"
+        width="300px"
+        >
+
+        <!-- Text -->
+        <Label text="Text"/>
+        <Input
+            placeholder="Enter text"
+            type="Text" />
+
+        <!-- Number -->
+        <Label text="Number"/>
+        <Input
+            placeholder="Enter number"
+            type="Number" />
+
+        <!-- Email -->
+        <Label text="Email"/>
+        <Input
+            placeholder="Enter email"
+            type="Email" />
+
+        <!-- Password -->
+        <Label text="Password"/>
+        <Input
+            placeholder="Enter password"
+            type="Password" />
+
+        <!-- Telephone -->
+        <Label text="Phone"/>
+        <Input
+            placeholder="Enter phone number"
+            type="Tel" />
+
+        <!-- URL -->
+        <Label text="Website"/>
+        <Input
+            placeholder="Enter URL"
+            type="Url" />
+
+        
+
+    </VBox>
+  <VBox>
+    <Text text="Image:" class="sapUiSmallMarginBottom" />
+    <Image src="../Images/image.png" width="250px" height="250px"/>
+</VBox>
+  <VBox >
+     	<Button text="Default" press="onPress" />
+				<Button type="Accept" text="Accept" press="onPress" />
+				<Button type="Reject" text="Reject" press="onPress" />
+				<!-- <Button icon="sap-icon://action" type="Transparent" press="onPress" ariaLabelledBy="actionButtonLabel"/> -->
+  </VBox>
+
+<SlideTile class="sapUiTinyMarginBegin sapUiTinyMarginTop">
+			<GenericTile
+				backgroundImage="../Images/image.png"
+				frameType="TwoByOne" press="pressOnTileOne">
+				<TileContent footer="August 21, 2016">
+					<NewsContent
+						contentText="SAP Unveils Powerful New Player Comparision Tool Exclusively on NFL.com"
+						subheader="Today, SAP News" />
+				</TileContent>
+			</GenericTile>
+			<GenericTile
+				backgroundImage="../Images/image copy.png"
+				frameType="TwoByOne" press="pressOnTileTwo">
+				<TileContent footer="August 21, 2016">
+					<NewsContent
+						contentText="Wind Map: Monitoring Real-Time and Forecasted Wind Conditions across the Globe"
+						subheader="Today, SAP News" />
+				</TileContent>
+			</GenericTile>
+		</SlideTile>
+
+   <!-- <VBox>
+        <Label text="First Name"/>
+        <Input
+            value=""
+            id="fname"
+            />
+            
+        <Label text="Last Name"/>
+        <Input
+             value=""
+             id="lname" />
+        <Button press="onPress" text="show"  />
+        <Input value=""  id="bton"/>
+				 
+    
+
+   </VBox> -->
+      <Button text="show" press="onPress"/>
+   	
+</mvc:View>

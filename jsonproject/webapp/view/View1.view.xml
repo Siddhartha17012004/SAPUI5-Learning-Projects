@@ -1,0 +1,179 @@
+ <mvc:View xmlns:form="sap.ui.layout.form" 
+controllerName="jsonproject.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page id="page" title="{i18n>title}">
+
+
+    <!-- <Button press="onPressButton" text="ok"></Button>
+    <Input placeholder="Enter your Number" liveChange="onInputLiveChange" id="sValue3"></Input>
+      <form:SimpleForm>
+           
+      <Input placeholder="Employee ID"></Input>
+      <Input placeholder="First Name"></Input>
+      <Input placeholder="Last Name"></Input>
+      <Input placeholder="Email"></Input>
+      <Input placeholder="Mobile Number"></Input>
+      <RadioButtonGroup>
+          <buttons>
+              <RadioButton text="Male" />
+              <RadioButton text="Female" />
+              <RadioButton text="Other" />
+          </buttons> -->
+
+      <!-- </RadioButtonGroup>
+
+      <Label text="Department" required="true"/>
+                <ComboBox
+                    selectedKey="{/Employee/department}"
+                    items="{/Departments}">
+                    <items>
+                        <core:Item
+                            key="{key}"
+                            text="{text}"
+                            />
+                    </items>
+                </ComboBox>
+   -->
+
+       <!-- <Label text="Date of Joining" required="true"/>
+                <DatePicker value="{/Employee/doj}" />
+
+                <Label text="Active" required="true"/>
+                <Switch state="{/Employee/active}" />
+
+                <HBox class="sapUiSmallMarginTop">
+                    <Button text="Submit" press=".onSubmit" type="Emphasized"/>
+                    <Button text="Clear" press=".onClear" class="sapUiSmallMarginBegin"/>
+                </HBox>
+
+     
+     </form:SimpleForm> -->
+
+    
+     <!-- <content>
+      <form:SimpleForm>
+
+    <Label required="true" text="EMPLOYEE ID"></Label>
+    <Input id="empID" type="Number"  value="" placeholder=" Please enter your Employee ID" required="true"></Input>
+    <Label required="true" text="FIRST NAME"></Label>
+    <Input id="Fname" type="Text" value="" placeholder="Please enter your First Name" required="true"></Input>
+    <Label required="true" text="LAST NAME"></Label>
+    <Input id="lName" type="Text" value="" placeholder="Please enter your Last Name" required="true"></Input>
+    <Label required="true" text="EMAIL ID"></Label>
+    <Input id="email" type="Email" value="" placeholder="Please enter your Email" required="true"></Input>
+    <Label required="true" text="PHONE NO."></Label>
+    <Input id="phoneNo" type="Number" value="" placeholder="Mobile No." required="true"></Input>
+
+
+    <Label required="true" text="GENDER"></Label>
+    <RadioButtonGroup id="gender" >
+    <RadioButton text="Male" editable="true"/>
+    <RadioButton text="Female" editable="true"/>
+    <RadioButton text="Others" editable="true"/>
+    </RadioButtonGroup>
+
+    <Label required="true" text="DEPARTMENT"></Label>
+    <ComboBox id="department" selectedKey="">
+       <core:Item key= "HR" text="HR"/>
+       <core:Item key= "Sales" text="Sales"/>
+       <core:Item key= "Developer" text="Developer"/>
+       <core:Item key= "Consultant" text="Consultant"/>
+    </ComboBox>
+
+
+    <Label id="DOJ" required="true" text="DATE OF JOINING"></Label>
+    <DatePicker></DatePicker>
+
+    <Label required="true" text="IS EMPLOYEE ACTIVE ?"></Label>
+    <Switch  id="active" enabled="true"></Switch>
+    
+
+    <Label required="true" text="BUTTONS"></Label>
+    <HBox>
+    <Button text="Submit" press="onPress"/>
+    <Button text="Clear" press="onClear"/>
+    </HBox>
+
+
+      </form:SimpleForm>
+    </content> -->
+
+
+           <!-- property binding -->
+            <Label text="Company Name: "></Label>
+            <Text text="{NewModel>/company/name}"></Text>
+            <Label text="Company code: "></Label>
+              <Text text="{NewModel>/company/name}"></Text> 
+            <Text text="{/company/code}"></Text>
+ 
+           <!-- context/element binding -->
+            <VBox binding="{NewModel>/company}">
+             <Label text="Company name: "></Label>
+               <Input  value="{NewModel>name}"></Input>  
+            </VBox>
+            <VBox binding="{appModel>/employees/1/address/1}">
+             <Label text="emp adress: "></Label>
+              <Input  value="{appModel>at}"></Input>
+            </VBox>
+
+
+         <content>
+            <form:SimpleForm binding="{NewStudent>/StudentDetailes}">
+                 <Label text="Student ID"/>
+                <Input value="{NewStudent>studentId}" />
+
+                 <Label text="Student Name"/>
+                <Input value="{NewStudent>studentName}" />
+
+                 <Label text="Department"/>
+                 <Input value="{NewStudent>department}" />
+
+                 <Label text="Address"/>
+                 <Input value="{NewStudent>address}" />
+            
+            </form:SimpleForm>
+ 
+            </content>
+
+            <!-- table -->
+
+
+            <Table items="{listModel>/companies}">
+               <columns>
+                    <Column>
+                       <Text text="Name"/>
+                    </Column>
+                    <Column>
+                       <Text text="City"/>
+                    </Column>
+                    <Column>
+                      <Text text="State"/>
+                    </Column>
+                    <Column>
+                      <Text text="County"/>
+                    </Column>       
+                    <Column>
+                      <Text text="Revenue"/>
+                    </Column>       
+               </columns>
+
+                    <ColumnListItem>
+                        <cells>
+                           <Text text="{listModel>name}"/>
+                           <Text text="{listModel>city}"/>
+                           <Text text="{listModel>state}"/>
+                           <Text text="{listModel>county}"/>
+                           <Text text="{listModel>revenue}"/>
+                          
+                        </cells>
+                    </ColumnListItem>
+            
+            </Table>
+    </Page>
+</mvc:View>
+
+
+
+

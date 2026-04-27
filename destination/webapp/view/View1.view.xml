@@ -1,0 +1,120 @@
+<mvc:View controllerName="destination.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:m="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:u="sap.ui.unified">
+    <Page id="page" title="{i18n>title}">
+
+ <!-- <Button text="Get Data" press="onPress"/>
+ <Button text="Put Data" press="onPressPut"/>
+ <Button text="PATCH Data" press="onPressPatch"/>
+ <Button text="DELETE Data" press="onPressdelete"/>
+
+    <Table  id="productTable"
+            items="{/Products}">
+
+            <columns>
+                <Column>
+                    <Text text="Product ID"/>
+                </Column>
+
+                <Column>
+                    <Text text="Name"/>
+                </Column>
+
+                <Column>
+                    <Text text="Description"/>
+                </Column>
+
+                <Column>
+                    <Text text="ReleaseDate"/>
+                </Column>
+
+                <Column>
+                    <Text text="DiscontinuedDate"/>
+                </Column>
+
+                <Column>
+                    <Text text="Rating"/>
+                </Column>
+
+                <Column>
+                    <Text text="Price"/>
+                </Column>
+            </columns>
+
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{ID}"/>
+                        <Text text="{Name}"/>
+                        <Text text="{Description}"/>
+                        <Text text="{ReleaseDate}"/>
+                        <Text text="{DiscontinuedDate}"/>
+                     
+                        <Text text="{Rating}"/>
+                      
+                        <Text text= "{Price}"/>                              
+                    </cells>
+                </ColumnListItem>
+            </items>
+
+        </Table> -->
+
+
+
+
+ <m:VBox class="pageContainer" justifyContent="Center" alignItems="Center" height="100%">
+    
+    <l:VerticalLayout class="uploadContainer">
+        
+        <m:Title text="Upload File" level="H3" class="sapUiSmallMarginBottom"/>
+        
+        <u:FileUploader
+            id="fileUploader"
+            name="myFileUpload"
+            uploadUrl="upload/"
+            tooltip="Upload your file to the local server"
+            uploadComplete="handleUploadComplete"
+            class="fileUploaderStyle"/>
+
+        <m:Button
+            text="Upload File"
+            press="handleUploadPress"
+            class="uploadBtn"/>
+            
+    </l:VerticalLayout>
+
+</m:VBox>
+
+
+  <headerContent>
+        <m:FlexBox wrap="Wrap">
+
+            <!-- Laptop Image -->
+            <m:Avatar src="{Image}" displaySize="L"
+                class="sapUiTinyMarginEnd"/>
+
+            <!-- Laptop Details -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Name" text="{Name}"/>
+                <m:ObjectStatus title="Price" text="{Price} USD"/>
+                <m:ObjectStatus title="Availability" text="In Stock" state="Success"/>
+            </layout:VerticalLayout>
+
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Description" text="{Description}"/>
+            </layout:VerticalLayout>
+        
+            <!-- Rating -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus text="Average Rating"/>
+                <m:RatingIndicator value="{Rating}" maxValue="5"/>
+            </layout:VerticalLayout>
+        
+        </m:FlexBox>
+    </headerContent>
+        
+    </Page>
+</mvc:View>

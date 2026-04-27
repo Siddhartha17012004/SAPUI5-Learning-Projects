@@ -1,0 +1,71 @@
+<mvc:View controllerName="bindingproject.controller.Details"
+    
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+	
+	xmlns:core="sap.ui.core"
+	>
+    
+    <!-- <VBox >
+             <Label text="Employee Name" />
+            <Input placeholder="Enter name" />
+
+             <Label text="Employee ID" />
+            <Input placeholder="Enter Employee ID" />
+
+             <Label text="Departmente" />
+            <Input placeholder="Enter Department" />
+
+             <Label text="Salary" />
+            <Input placeholder="Enter Your Salary" />
+
+             <Label text="Location" />
+            <Input placeholder="Enter Your Location" />  
+             
+       </VBox> -->
+
+
+
+
+
+
+ 	<f:SimpleForm id="SimpleFormChange354"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false" >
+			<f:content >
+				<Label text="Stdudent Id" />
+				<Input id="StdId" value="{EmpModel2>/newStudent/StudentID}" />
+				<Label text="Name" />
+				<Input value="{EmpModel2>/newStudent/StudentNAME}"/>
+				
+				
+				<Label text="Age" />
+				<Input value="{EmpModel2>/newStudent/StudentAge}"/>
+				
+				<Label text="Course" />
+                <Input value="{EmpModel2>/newStudent/StudentCourse}" />
+				<Label text="City" />
+                <Input value="{EmpModel2>/newStudent/StudentCity}" />
+
+
+				<Button press="onSave" text="save" />
+			
+			</f:content>
+		</f:SimpleForm>
+</mvc:View>

@@ -1,0 +1,117 @@
+<mvc:View
+    controllerName="ui5project.controller.Reports"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+    height="100%">
+
+    <Page title="Reports" class="reportsPage">
+
+        <content>
+
+            <VBox class="sapUiMediumMargin reportsContainer" width="100%">
+
+                <!-- BAR CHART CARD -->
+                <Panel headerText="Employee Present Days - Bar Chart" width="100%"  class="reportCard">
+
+                    <viz:VizFrame
+                        id="idVizFrameBar"
+                        vizType="bar"
+                        width="100%"
+                        height="400px"
+                        uiConfig="{applicationSet:'fiori'}">
+
+                        <viz:dataset>
+                            <viz.data:FlattenedDataset data="{EmpModel>/employees}">
+                                
+                                <!-- DIMENSION -->
+                                <viz.data:dimensions>
+                                    <viz.data:DimensionDefinition
+                                        name="Name"
+                                        value="{EmpModel>name}" />
+                                </viz.data:dimensions>
+
+                                <!-- MEASURE -->
+                                <viz.data:measures>
+                                    <viz.data:MeasureDefinition
+                                        name="PresentDays"
+                                        value="{EmpModel>presentDays}" />
+                                </viz.data:measures>
+
+                            </viz.data:FlattenedDataset>
+                        </viz:dataset>
+
+                        <!-- FEEDS -->
+                        <viz:feeds>
+                            <viz.feeds:FeedItem
+                                uid="valueAxis"
+                                type="Measure"
+                                values="PresentDays" />
+                            <viz.feeds:FeedItem
+                                uid="categoryAxis"
+                                type="Dimension"
+                                values="Name" />
+                        </viz:feeds>
+
+                    </viz:VizFrame>
+
+                </Panel>
+
+                <!-- PIE CHART CARD -->
+                <Panel
+                    headerText="Employee Present Days - Pie Chart"
+                    width="100%"
+                    class="reportCard sapUiMediumMarginTop">
+
+                    <viz:VizFrame
+                        id="idVizFramePie"
+                        vizType="pie"
+                        width="100%"
+                        height="400px"
+                        uiConfig="{applicationSet:'fiori'}">
+
+                        <viz:dataset>
+                            <viz.data:FlattenedDataset data="{EmpModel>/employees}">
+                                
+                                <!-- DIMENSION -->
+                                <viz.data:dimensions>
+                                    <viz.data:DimensionDefinition
+                                        name="Name"
+                                        value="{EmpModel>name}" />
+                                </viz.data:dimensions>
+
+                                <!-- MEASURE -->
+                                <viz.data:measures>
+                                    <viz.data:MeasureDefinition
+                                        name="PresentDays"
+                                        value="{EmpModel>presentDays}" />
+                                </viz.data:measures>
+
+                            </viz.data:FlattenedDataset>
+                        </viz:dataset>
+
+                        <!-- FEEDS -->
+                        <viz:feeds>
+                            <viz.feeds:FeedItem
+                                uid="size"
+                                type="Measure"
+                                values="PresentDays" />
+                            <viz.feeds:FeedItem
+                                uid="color"
+                                type="Dimension"
+                                values="Name" />
+                        </viz:feeds>
+
+                    </viz:VizFrame>
+
+                </Panel>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

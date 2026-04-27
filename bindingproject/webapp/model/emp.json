@@ -1,0 +1,16 @@
+{
+                 "newStudent": {
+                     "StudentID": "",
+                     "StudentNAME": "", 
+                   "StudentAge": "",
+                  "StudentCourse": "",
+                   "StudentCity": ""
+               },
+                   "student": [
+           { "StudentID": "S001", "StudentNAME": "Siddhartha", "StudentAge": 22, "StudentCourse": "B.Tech", "StudentCity": "Bhubaneswar" },
+           { "StudentID": "S002", "StudentNAME": "Asish", "StudentAge": 23, "StudentCourse": "MBA", "StudentCity": "Mumbai" },
+           { "StudentID": "S003", "StudentNAME": "Saeee", "StudentAge": 24, "StudentCourse": "BCA", "StudentCity": "Delhi" }
+  ]
+             }
+
+

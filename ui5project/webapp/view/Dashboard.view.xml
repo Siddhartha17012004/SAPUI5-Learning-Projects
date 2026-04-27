@@ -1,0 +1,56 @@
+<mvc:View
+    controllerName="ui5project.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:u="sap.ui.unified">
+
+<Page title="Dashboard" class="dashboardPage">
+
+    <content>
+
+        <!-- VERTICAL LAYOUT -->
+       <VBox alignItems="Center" class="dashboardContainer">
+
+            <!-- PROFILE CARD -->
+            <Panel width="350px" class="sapUiMediumMargin cardStyle">
+
+                <!-- HEADER -->
+                <headerToolbar>
+                    <Toolbar height="80px">
+
+                        <Avatar 
+                            src="controller/images/captain-america-avengers-endgame-worthy-thors-hammer-3840x3300-103 (1).jpg"
+                            displaySize="L"
+                            class="sapUiSmallMarginEnd"/>
+
+                        <VBox>
+                            <Title text="Siddhartha Rout" level="H3"/>
+                            <Text text="SAP-UI5 Developer"/>
+                        </VBox>
+
+                    </Toolbar>
+                </headerToolbar>
+
+                <!-- CONTENT -->
+                <VBox class="sapUiSmallMargin">
+                    <Text text="📧 siddhartharout11@gmail.com"/>
+                    <Text text="📱 +91 7609970406"/>
+                    <Text text="📍 Bhubaneswar, Odisha"/>
+                </VBox>
+
+            </Panel>
+
+            <!-- CALENDAR BELOW -->
+            <Panel width="400px" headerText="Calendar" class="sapUiMediumMargin">
+
+                <u:Calendar id="calendar"/>
+
+            </Panel>
+
+        </VBox>
+
+    </content>
+
+</Page>
+
+</mvc:View>

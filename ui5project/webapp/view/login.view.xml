@@ -1,0 +1,124 @@
+<!-- <mvc:View
+controllerName="ui5project.controller.login"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.tnt"
+xmlns:m="sap.m">
+<m:SplitApp id="splitApp">
+<m:masterPages>
+ <m:Page showHeader="false" >
+        <ToolPage id="toolPage">
+
+        <header>
+        <m:OverflowToolbar>
+        <m:Title text="Employee Portal"/>
+        </m:OverflowToolbar>
+        </header>
+
+        <sideContent>
+
+            <SideNavigation itemSelect="onItemSelect">
+
+                <NavigationList>
+
+                    <NavigationListItem
+                    text="Dashbord"
+                    icon="sap-icon://home"
+                    key="Dashbord"/>
+
+                    <NavigationListItem
+                    text="Employee"
+                    icon="sap-icon://employee"
+                    key="Employee"/>
+
+                    <NavigationListItem
+                    text="Reports"
+                    icon="sap-icon://business-objects-experience"
+                    key="Reports"/>
+
+                </NavigationList>
+
+            </SideNavigation>
+
+        </sideContent>
+        </ToolPage>
+    </m:Page>
+</m:masterPages>
+<m:detailPages>
+  <m:Page showHeader="false" >
+     <m:Text text="Welcome"></m:Text>
+  </m:Page>
+</m:detailPages>
+</m:SplitApp>
+
+</mvc:View> -->
+<mvc:View
+    controllerName="ui5project.controller.login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:tnt="sap.tnt"
+    xmlns:m="sap.m">
+
+<m:SplitApp id="splitApp" class="mainApp">
+
+<m:masterPages>
+    <m:Page showHeader="false" class="sidePage">
+
+        <tnt:ToolPage class="toolPage">
+
+            <tnt:header>
+                <m:OverflowToolbar class="appHeader">
+                    <m:Title text="Employee Portal"/>
+                </m:OverflowToolbar>
+            </tnt:header>
+
+            <tnt:sideContent>
+                <tnt:SideNavigation itemSelect="onItemSelect" class="sideNav">
+
+                    <tnt:NavigationList>
+
+                        <tnt:NavigationListItem
+                            text="Dashboard"
+                            key="Dashboard"
+                            icon="sap-icon://home"/>
+
+                        <tnt:NavigationListItem
+                            text="Employee"
+                            key="Employee"
+                            icon="sap-icon://employee"/>
+
+                        <tnt:NavigationListItem
+                            text="Reports"
+                            key="Reports"
+                            icon="sap-icon://business-objects-experience"/>
+
+                    </tnt:NavigationList>
+
+                </tnt:SideNavigation>
+            </tnt:sideContent>
+
+        </tnt:ToolPage>
+
+    </m:Page>
+</m:masterPages>
+
+<m:detailPages>
+    <m:Page showHeader="false" class="detailPage">
+                   <m:Image
+                    src="controller/images/image.png"
+                    width="120px"
+                    height="auto"
+                    class="logoTopRight"/> 
+                <m:VBox
+                
+                    height="100%"
+                    justifyContent="Center"
+                    alignItems="Center">
+
+                    <m:Text text="Wellcome to BadgeBytes" class="containt"/>
+
+                </m:VBox>
+    </m:Page>
+</m:detailPages>
+
+</m:SplitApp>
+
+</mvc:View>

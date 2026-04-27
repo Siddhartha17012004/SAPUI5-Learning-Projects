@@ -1,0 +1,151 @@
+<core:FragmentDefinition
+xmlns="sap.m"
+xmlns:core="sap.ui.core"
+xmlns:f="sap.ui.layout.form">
+
+<Dialog title="Employee Detailes">
+   <!-- <Text text="Tosali jiba" />
+
+
+        <VBox >
+            <Label text="Name" />
+            <Input placeholder="Enter name" />
+
+            <Label text="Phone no" />
+            <Input placeholder="Enter Mobile no" />
+
+            <Label text="kete bele jiba" />
+            <Input placeholder="time kuha" />
+        </VBox>
+            <beginButton>
+               <Button
+                   text="Hmm sure"
+                   press="onYesPress" />
+            </beginButton>
+             <endButton>
+                 <Button
+                    text="Na ma"
+                    press="onClosepress" />
+        
+        </endButton> -->
+
+
+
+
+
+       
+       <!-- <Text text="Employee Detailes" />
+       <VBox >
+             <Label text="Employee Name" />
+            <Input placeholder="Enter name" />
+
+             <Label text="Employee ID" />
+            <Input placeholder="Enter Employee ID" />
+
+             <Label text="Departmente" />
+            <Input placeholder="Enter Department" />
+
+             <Label text="Salary" />
+            <Input placeholder="Enter Your Salary" />
+
+             <Label text="Location" />
+            <Input placeholder="Enter Your Location" />   
+       </VBox>
+
+
+          <beginButton>
+
+                <Button text="Cancel"
+                         press="onCancelPress"/>
+                        
+          </beginButton>
+
+
+          <endButton>
+             
+                 <Button
+                   text="Save"
+                   press="onSavePress" />
+          
+          </endButton> -->
+
+      <!-- <content> -->
+      <!-- <Table id="EmpIdTable"
+		    items="{EmpModel2>/Employees}"
+            
+            itemPress="onRowClick">
+	     <columns>
+		      <Column>
+		         <Text text="EmpId"/>
+		      </Column>
+		      <Column>
+		         <Text text="Name"/>
+		      </Column>
+		      <Column>
+		         <Text text="Department"/>
+		      </Column>
+		      <Column>
+		        <Text text="Salary"/>
+		      </Column>
+		      <Column>
+		        <Text text="Location"/>
+		      </Column>
+		 
+		 </columns>
+
+
+		       <ColumnListItem type="Active">
+                        <cells>
+                           <Text text="{EmpModel2>EmpId}"/>
+                           <Text text="{EmpModel2>Name}"/>
+                           <Text text="{EmpModel2>Department}"/>
+                           <Text text="{EmpModel2>Salary}"/>
+                           <Text text="{EmpModel2>Location}"/>
+                          
+                        </cells>
+                </ColumnListItem>
+	
+	</Table> -->
+
+
+                <VBox class="sapUiSmallMargin">
+		            <f:SimpleForm binding="{viewModel2>/}">
+			            <f:content>
+				          <Label text="EmpId" />
+				          <Input id="name" value="{viewModel2>EmpId}" />
+
+				          <Label text="Name" />
+				          <Input value="{viewModel2>Name}"/>
+
+				          <Label text="Department" />
+				          <Input value="{viewModel2>Department}"/>
+
+				          <Label text="Salary" />
+				          <Input value="{viewModel2>Salary}"/>
+
+				          <Label text="Location" />
+				          <Input value="{viewModel2>Location}"/>
+				
+			
+			         </f:content>
+		          </f:SimpleForm>
+	           </VBox>
+
+
+           
+      
+      <!-- </content> -->
+       
+
+
+      <beginButton>
+            <Button
+                text="Close"
+                press="onCloseDialog"/>
+        </beginButton>
+
+
+</Dialog>
+
+
+</core:FragmentDefinition>

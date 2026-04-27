@@ -1,0 +1,253 @@
+/* Enter your custom styles here */
+.sapMLabel {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.sapMInputBaseInner {
+    border-radius: 6px;
+    padding: 6px;
+}
+
+.loginCard {
+    padding: 10px;
+}
+/* Background */
+.loginPage {
+    background: linear-gradient(to right, #d3e368, #40b3b9);
+}
+
+.loginCard {
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    background: rgba(162, 249, 41, 0.2);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+    border: 1px solid rgba(64, 212, 140, 0.3);
+}
+
+/* Panel main */
+.loginCard.sapMPanel {
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    background: linear-gradient(to right, #d3e368, #40b3b9) !important; /* new gradient */
+    box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+    border: 1px solid rgba(64, 212, 140, 0.3);
+}
+
+/* Panel inner content */
+.loginCard .sapMPanelContent {
+    background: transparent !important; /* prevent white overlay */
+}
+/*  Small Login Card */
+.loginBox {
+    background: linear-gradient(to right, #ae7979, #abc6e0);
+    padding: 25px 20px;
+    border-radius: 12px;
+    width: 260px;
+    margin: 120px auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/*  Inputs */
+.loginBox .sapMInputBase {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/*  Button */
+.loginBox .sapMBtn {
+    width: 100%;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+/*  Hover */
+.loginBox .sapMBtn:hover {
+    transform: scale(1.03);
+    transition: 0.2s;
+}
+
+
+
+/* Whole App Background */
+.mainApp {
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+}
+
+/* Sidebar Page */
+.sidePage {
+    background-color: #1e293b; /* dark blue */
+}
+
+/*  ToolPage */
+.toolPage {
+    height: 100%;
+}
+
+/*  Header */
+.appHeader {
+    background-color: #0f172a;
+    color: white;
+}
+
+.appHeader .sapMTitle {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*  Side Navigation */
+.sideNav {
+    background-color: #1e293b;
+}
+
+/*  Navigation Items */
+.sideNav .sapTntNavLI {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/*  Hover Effect */
+.sideNav .sapTntNavLI:hover {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+/*  Selected Item */
+.sideNav .sapTntNavLIItemSelected {
+    background-color: #1976d2 !important;
+    color: white !important;
+}
+
+/*  Detail Page */
+.detailPage {
+   background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.dashboardPage {
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+}
+
+
+.cardStyle {
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    background-color: #ffffff;
+}
+
+.dashboardContainer {
+    padding-top: 30px;
+}
+
+
+/*  Page Background */
+.employeePage {
+    background: linear-gradient(to right, #f3e5f5, #e1f5fe);
+}
+
+/*  Table Container */
+.employeeTable {
+    background-color: #ffffff;
+    border-radius: 12px;
+    margin: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/*  Header Row */
+.employeeTable .sapMTableTH {
+    background-color: #1976d2;
+}
+
+.employeeTable .sapMTableTH .sapMText {
+    color: white;
+    font-weight: bold;
+}
+
+/* 📄 Table Cells */
+.employeeTable .sapMListTblCell {
+    padding: 12px;
+    font-size: 14px;
+}
+
+/*  Alternate Row Color */
+.employeeTable .sapMListTblRow:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/*  Hover Effect */
+.employeeTable .sapMListTblRow:hover {
+    background-color: #e3f2fd;
+    transition: 0.3s;
+}
+
+
+/*  Page Background */
+.reportsPage {
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+}
+
+/*  Container spacing */
+.reportsContainer {
+    padding: 10px;
+}
+
+/*  Card Style (Panel) */
+.reportCard {
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+/*  Panel Header */
+.reportCard .sapMPanelHdr {
+    background-color: #1976d2;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/*  Chart spacing inside card */
+.reportCard .sapVizFrame {
+    padding: 10px;
+}
+
+/*  Hover Effect on Card */
+.reportCard:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.15);
+}
+
+
+/* footer
+
+button[data-ui5-accesskey="r"],
+button[data-ui5-accesskey="c"] * {
+    display: none;
+} */
+
+
+/* logo */
+
+.detailPage {
+    position: relative;  /* IMPORTANT */
+}
+
+.logoTopRight {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+.containt {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,74 @@
+<mvc:View controllerName="ui5project.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+<Page id="Loginpage" showHeader="false" class="loginPage">
+
+    <content>
+
+        <VBox height="100%" justifyContent="Center" alignItems="Center">
+
+            <!-- LOGIN CARD -->
+            <Panel width="320px" class="loginCard">
+
+                <VBox class="sapUiMediumMargin" alignItems="Center">
+
+                    <!-- ICON -->
+                                <Image
+                    src="controller/images/image.png"
+                    width="140px"
+                    height="auto"
+                    class="sapUiSmallMarginBottom"/>
+
+                    <!-- TITLE -->
+                    <Title text="Login to Continue" class="sapUiSmallMarginBottom" level="H2" />
+                   
+
+                     <VBox width="100%">
+
+                        <!-- Username -->
+                        <Label text="Username" labelFor="username"/>
+                        <Input
+                            id="username"
+                            placeholder="Enter your username"
+                            width="100%"
+                            class="sapUiTinyMarginBottom"/>
+
+                        <!-- Password -->
+                        <Label text="Password" labelFor="password"/>
+                        <Input
+                            id="password"
+                            type="Password"
+                            placeholder="Enter your password"
+                            width="100%"
+                            class="sapUiTinyMarginBottom"/>
+
+                    </VBox>
+
+                    <!-- BUTTON -->
+                    <Button
+                        text="Login"
+                        type="Emphasized"
+                        press="onLogin"
+                        width="100%"
+                        class="sapUiMediumMarginTop"/>
+
+                </VBox>
+
+            </Panel>
+
+        </VBox>
+
+    </content>
+
+   <!-- <footer>
+    <Toolbar design="Auto">
+        <Button text="Reject"/>
+        <Button text="Reward"/>
+        <Button text="Cancel"/>
+    </Toolbar>
+   </footer> -->
+
+</Page>
+
+</mvc:View>

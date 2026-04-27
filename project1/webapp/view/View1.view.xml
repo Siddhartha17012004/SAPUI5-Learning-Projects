@@ -1,0 +1,79 @@
+<mvc:View
+    controllerName="project1.controller.View1"
+    xmlns:m="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.ui.table"
+    xmlns:core="sap.ui.core"
+    xmlns:u="sap.ui.unified">
+
+    <m:Page title="Cloth table" showHeader="false" enableScrolling="false">
+        <m:content>
+
+            <TreeTable
+                id="TreeTableBasic"
+                rows="{
+                    path:'EmpModel2>/catalog/clothing/categories',
+                    parameters:{arrayNames:['categories']}
+                }"
+                selectionMode="MultiToggle"
+                enableSelectAll="false"
+                ariaLabelledBy="title">
+
+                <!-- 🔹 Toolbar -->
+                <extension>
+                    <m:OverflowToolbar>
+                        <m:Title id="title" text="Clothing"/>
+                        <m:ToolbarSpacer/>
+                        <m:Button text="Collapse all" press="onCollapseAll"/>
+                        <m:Button text="Collapse selection" press="onCollapseSelection"/>
+                        <m:Button text="Expand first level" press="onExpandFirstLevel"/>
+                        <m:Button text="Expand selection" press="onExpandSelection"/>
+                    </m:OverflowToolbar>
+                </extension>
+
+                <!-- 🔹 Columns -->
+                <columns>
+
+                    <!-- Category -->
+                    <Column width="13rem">
+                        <m:Label text="Categories"/>
+                        <template>
+                            <m:Text text="{EmpModel2>name}" wrapping="false"/>
+                        </template>
+                    </Column>
+
+                    <!-- Price -->
+                    <Column width="9rem">
+                        <m:Label text="Price"/>
+                        <template>
+                            <u:Currency
+                                value="{EmpModel2>amount}"
+                                currency="{EmpModel2>currency}"/>
+                        </template>
+                    </Column>
+
+                    <!-- Size -->
+                    <Column width="11rem">
+                        <m:Label text="Size"/>
+                        <template>
+                            <m:Select
+                                items="{EmpModel2>/sizes}"
+                                selectedKey="{EmpModel2>size}"
+                                visible="{= !!${EmpModel2>size}}"
+                                forceSelection="false">
+
+                                <core:Item
+                                    key="{EmpModel2>key}"
+                                    text="{EmpModel2>value}"/>
+                            </m:Select>
+                        </template>
+                    </Column>
+
+                </columns>
+
+            </TreeTable>
+
+        </m:content>
+    </m:Page>
+
+</mvc:View>

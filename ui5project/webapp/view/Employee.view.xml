@@ -1,0 +1,34 @@
+<mvc:View 
+    controllerName="ui5project.controller.Employee"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m">
+
+    <m:Page id="employeesPage" title="Employees" class="employeePage">
+
+        <m:Table items="{EmpModel>/employees}"  class="employeeTable">
+
+            <m:columns>
+                <m:Column><m:Text text="Name"/></m:Column>
+                <m:Column><m:Text text="Age"/></m:Column>
+                <m:Column><m:Text text="Designation"/></m:Column>
+                <m:Column><m:Text text="Present Days"/></m:Column>
+                <m:Column><m:Text text="Salary"/></m:Column>
+            </m:columns>
+
+            <m:items>
+                <m:ColumnListItem>
+                    <m:cells>
+                        <m:Text text="{EmpModel>name}"/>
+                        <m:Text text="{EmpModel>age}"/>
+                        <m:Text text="{EmpModel>designation}"/>
+                        <m:Text text="{EmpModel>presentDays}"/>
+                        <m:Text text="{EmpModel>salary}"/>
+                    </m:cells>
+                </m:ColumnListItem>
+            </m:items>
+
+        </m:Table>
+
+    </m:Page>
+
+</mvc:View>

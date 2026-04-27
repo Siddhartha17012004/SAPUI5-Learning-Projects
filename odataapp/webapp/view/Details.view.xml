@@ -1,0 +1,43 @@
+<mvc:View controllerName="odataapp.controller.Details"
+   xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+	
+	xmlns:core="sap.ui.core">
+
+<Page title="Create Product">
+
+<f:SimpleForm editable="true" id="asish">
+
+<Label text="ID"/>
+<Input id="productId" value="{ID}" type="Number"/>
+
+<Label text="Name" />
+<Input id="name"  value="{Name}"/>
+
+
+
+<Label text="Description" />
+<Input id="description" value="{Description}"/>
+
+<Label text="ReleaseDate" />
+<DatePicker id="releaseDate" value="{ReleaseDate}"/>
+
+<Label text="DiscontinuedDate"/>
+<DatePicker id="discontinuedDate" value="{DiscontinuedDate}"/>
+
+<Label text="Rating"/>
+<Input id="rating" type="Number" value="{Rating}"/>
+
+<Label text="Price"/>
+<Input id="price" value="{Price}"/>
+
+
+<Button text="Save" press="onSave"/>
+<Button text="Cancel" press="onCancel"/>
+
+</f:SimpleForm>
+
+</Page>
+</mvc:View>
